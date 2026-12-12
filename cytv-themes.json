@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "repository": "https://github.com/skowron124/baltyk-tv",
+  "themes": [
+    {
+      "id": "github:skowron124/baltyk-tv:baltyk-pogoda",
+      "title": "Bałtyk · Pogoda",
+      "themeVersion": "1.0.0",
+      "path": "distributions/baltyk-pogoda/1.0.0/cytv-theme.json",
+      "sha256": "a5cd60cdee6ee919c32fc85e5ba3dd575d439c874666e7cce330427441bb73ae"
+    }
+  ]
+}

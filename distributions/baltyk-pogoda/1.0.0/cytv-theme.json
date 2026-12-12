@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "themeApiVersion": 1,
+  "id": "github:skowron124/baltyk-tv:baltyk-pogoda",
+  "title": "Bałtyk · Pogoda",
+  "description": "Wieczór nad morzem. Małe ikony z podpisami i miejsce na pogodę pod zegarem. Pogodę włącz w ustawieniach.",
+  "author": {
+    "name": "Adam × ChatGPT",
+    "url": "https://chatgpt.com/"
+  },
+  "themeVersion": "1.0.0",
+  "layout": {
+    "preset": "scenic-grid",
+    "columns": 8,
+    "allowColumnOverride": false,
+    "spacingScale": 1,
+    "textScale": 1,
+    "focusScale": 1.1,
+    "weather": {
+      "formats": [
+        "text"
+      ],
+      "scale": 0.92,
+      "padding": 0,
+      "icons": "monochrome"
+    }
+  },
+  "defaults": {
+    "wallpaperAssetId": "morze",
+    "dim": 0.01,
+    "accent": "#ffd59b"
+  },
+  "assets": [
+    {
+      "id": "morze",
+      "path": "assets/baltyk.jpg",
+      "width": 1920,
+      "height": 1080,
+      "mediaType": "image/jpeg",
+      "size": 462923,
+      "sha256": "5c89aae6a69b7d1292663511c43ddccd5db15ca822bd9a89901131dc76dda2c3"
+    },
+    {
+      "id": "karta",
+      "path": "assets/preview.jpg",
+      "width": 960,
+      "height": 540,
+      "mediaType": "image/jpeg",
+      "size": 91050,
+      "sha256": "43e9a3c142e67dabaeabac6c538c551fd8afa9bcee36cabd8db9f66dee46b21c"
+    },
+    {
+      "id": "input",
+      "path": "assets/input.png",
+      "width": 96,
+      "height": 96,
+      "mediaType": "image/png",
+      "size": 909,
+      "sha256": "87f285caa1cdbcbf68377185086f4d37a01d7f2b308e04e842c410ab190c232a"
+    },
+    {
+      "id": "network",
+      "path": "assets/network.png",
+      "width": 96,
+      "height": 96,
+      "mediaType": "image/png",
+      "size": 1477,
+      "sha256": "2a35f84d377a44f8ee777ffbfbfd5235ca56743518d2b25b49ffaa6eebbf15b9"
+    },
+    {
+      "id": "settings",
+      "path": "assets/settings.png",
+      "width": 96,
+      "height": 96,
+      "mediaType": "image/png",
+      "size": 2486,
+      "sha256": "e3ccef7d9821b4107578c9f4cdd9c79e92449995915dc543b2523fb78b4bcb50"
+    }
+  ],
+  "previewAssetId": "karta",
+  "license": {
+    "identifier": "LicenseRef-Personal",
+    "textPath": "LICENSE.txt",
+    "creditsPath": "CREDITS.txt"
+  },
+  "source": {
+    "repository": "https://github.com/skowron124/baltyk-tv",
+    "commit": "da329039bfd578e9ef1eea0efe3d958ed1863a37"
+  },
+  "requires": {
+    "minimumHomeVersion": "1.25.0",
+    "capabilities": [
+      "weather-v1"
+    ]
+  },
+  "documents": [
+    {
+      "path": "LICENSE.txt",
+      "size": 179,
+      "sha256": "3553aa21bec9dc847d70d8a49bc0884134b1e0a484b7f9abed68084279958464"
+    },
+    {
+      "path": "CREDITS.txt",
+      "size": 376,
+      "sha256": "9accf8dbd2f0c320599ce6a83d9bcf3f0b52622510ca54bd35f17ad2e0951651"
+    }
+  ],
+  "rules": {
+    "path": "rules.json",
+    "size": 12602,
+    "sha256": "1fad2f107d9932abe2ba29df7929710ce0f51320dd3c8198b892e15deebce667"
+  }
+}
