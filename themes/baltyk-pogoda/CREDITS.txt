@@ -1,0 +1,1 @@
+Bałtyk. Projekt dla Adama wykonany z ChatGPT. Tapeta to autorska wizualizacja wybrzeża wygenerowana w OpenAI. Motyw korzysta z mechanizmu Clean Your TV. Podgląd zawiera przykładowe ikony aplikacji, w tym z zestawu referencyjnego Clean Your TV. Repozytorium dystrybucyjne: https://github.com/skowron124/baltyk-tv. Motyw osobisty; nie jest oficjalnym motywem Clean Your TV.

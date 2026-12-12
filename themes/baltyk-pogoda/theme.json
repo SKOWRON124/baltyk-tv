@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "themeApiVersion": 1,
+  "id": "github:skowron124/baltyk-tv:baltyk-pogoda",
+  "title": "Bałtyk · Pogoda",
+  "description": "Wieczór nad morzem. Małe ikony z podpisami i miejsce na pogodę pod zegarem. Pogodę włącz w ustawieniach.",
+  "author": {
+    "name": "Adam × ChatGPT",
+    "url": "https://chatgpt.com/"
+  },
+  "themeVersion": "1.0.0",
+  "layout": {
+    "preset": "scenic-grid",
+    "columns": 8,
+    "allowColumnOverride": false,
+    "spacingScale": 1,
+    "textScale": 1,
+    "focusScale": 1.1,
+    "weather": {
+      "formats": [
+        "text"
+      ],
+      "scale": 0.92,
+      "padding": 0,
+      "icons": "monochrome"
+    }
+  },
+  "defaults": {
+    "wallpaperAssetId": "morze",
+    "dim": 0.01,
+    "accent": "#ffd59b"
+  },
+  "assets": [
+    {
+      "id": "morze",
+      "path": "assets/baltyk.jpg",
+      "width": 1920,
+      "height": 1080,
+      "mediaType": "image/jpeg"
+    },
+    {
+      "id": "karta",
+      "path": "assets/preview.jpg",
+      "width": 960,
+      "height": 540,
+      "mediaType": "image/jpeg"
+    },
+    {
+      "id": "input",
+      "path": "assets/input.png",
+      "width": 96,
+      "height": 96,
+      "mediaType": "image/png"
+    },
+    {
+      "id": "network",
+      "path": "assets/network.png",
+      "width": 96,
+      "height": 96,
+      "mediaType": "image/png"
+    },
+    {
+      "id": "settings",
+      "path": "assets/settings.png",
+      "width": 96,
+      "height": 96,
+      "mediaType": "image/png"
+    }
+  ],
+  "previewAssetId": "karta",
+  "license": {
+    "identifier": "LicenseRef-Personal",
+    "textPath": "LICENSE.txt",
+    "creditsPath": "CREDITS.txt"
+  }
+}

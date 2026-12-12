@@ -1,0 +1,202 @@
+.ctv-home {
+  color:rgba(249,252,255,1);
+  background-color:rgba(6,25,42,1);
+}
+
+.ctv-ambient {
+  background-image:linear-gradient(0deg,rgba(0,0,0,0) 0%,rgba(0,0,0,0) 100%);
+}
+
+.ctv-clock {
+  color:rgba(255,253,248,1);
+  text-shadow:0px 6px 26px rgba(2,21,38,0.3);
+}
+
+.ctv-period {
+  color:rgba(255,213,155,1);
+  font-weight:400;
+  letter-spacing:1px;
+}
+
+.ctv-date {
+  color:rgba(228,242,255,1);
+  font-weight:400;
+  letter-spacing:1px;
+  text-shadow:0px 3px 14px rgba(0,14,32,0.62);
+}
+
+.ctv-shortcut {
+  color:rgba(249,252,255,1);
+  background-image:linear-gradient(155deg,rgba(201,238,255,0.16) 0%,rgba(141,180,219,0.07) 52%,rgba(120,186,217,0.1) 100%);
+  background-color:rgba(7,30,50,0.52);
+  border-color:rgba(225,244,255,0.33);
+  border-width:2px;
+  border-radius:31px;
+  font-weight:400;
+  box-shadow:0px 4px 14px 0px rgba(2,17,30,0.22);
+}
+
+.ctv-shortcut.is-focused {
+  color:rgba(249,252,255,1);
+  background-color:rgba(23,66,93,1);
+  background-image:linear-gradient(160deg,rgba(54,87,116,1) 0%,rgba(25,64,91,1) 100%);
+  border-color:rgba(255,213,155,1);
+  box-shadow:0px 0px 0px 2px rgba(255,213,155,1),0px 6px 25px 0px rgba(255,195,134,0.28);
+}
+
+.ctv-input-icon {
+  color:rgba(0,0,0,0);
+  background-image:url(assets/input.png);
+}
+
+.ctv-network-icon {
+  color:rgba(0,0,0,0);
+  background-image:url(assets/network.png);
+}
+
+.ctv-settings-icon {
+  color:rgba(0,0,0,0);
+  background-image:url(assets/settings.png);
+}
+
+.ctv-card {
+  border-radius:27px;
+  border-color:rgba(217,243,255,0.32);
+  box-shadow:0px 10px 26px 0px rgba(1,9,18,0.46),0px 0px 0px 1px rgba(218,239,255,0.2);
+  color:rgba(212,233,244,1);
+}
+
+.ctv-card.is-focused {
+  box-shadow:0px 0px 0px 2px rgba(255,213,155,1),0px 0px 24px 1px rgba(255,185,96,0.34),0px 15px 28px 0px rgba(0,7,22,0.52);
+}
+
+.ctv-card.is-moving {
+  box-shadow:0px 0px 0px 3px rgba(123,210,252,1),0px 10px 24px 0px rgba(47,183,237,0.46);
+}
+
+.ctv-label {
+  color:rgba(212,233,244,1);
+  text-shadow:0px 3px 14px rgba(0,14,32,0.62);
+  font-weight:400;
+  letter-spacing:0px;
+}
+
+.ctv-label.is-focused {
+  color:rgba(255,213,155,1);
+  font-weight:500;
+  text-shadow:0px 3px 14px rgba(0,14,32,0.62);
+}
+
+.ctv-hero {
+  color:rgba(0,0,0,0);
+  text-shadow:0px 0px 0px rgba(0,0,0,0);
+}
+
+.ctv-position {
+  color:rgba(0,0,0,0);
+  text-shadow:0px 0px 0px rgba(0,0,0,0);
+}
+
+.ctv-inputs {
+  background-color:rgba(11,33,50,0.96);
+  background-image:linear-gradient(160deg,rgba(22,52,78,0.99) 0%,rgba(7,23,36,0.98) 100%);
+  border-color:rgba(217,243,255,0.32);
+  border-width:2px;
+  border-style:solid;
+  border-radius:30px;
+  box-shadow:0px 14px 36px 0px rgba(1,9,21,0.38);
+  color:rgba(249,252,255,1);
+}
+
+.ctv-library-panel {
+  background-color:rgba(11,33,50,0.96);
+  background-image:linear-gradient(160deg,rgba(22,52,78,0.99) 0%,rgba(7,23,36,0.98) 100%);
+  border-color:rgba(217,243,255,0.32);
+  border-width:2px;
+  border-style:solid;
+  border-radius:30px;
+  box-shadow:0px 14px 36px 0px rgba(1,9,21,0.38);
+  color:rgba(249,252,255,1);
+}
+
+.ctv-input-row {
+  color:rgba(249,252,255,1);
+  background-color:rgba(207,239,255,0.06);
+  border-color:rgba(160,223,255,0.18);
+  border-radius:18px;
+}
+
+.ctv-library-row {
+  color:rgba(249,252,255,1);
+  background-color:rgba(207,239,255,0.06);
+  border-color:rgba(160,223,255,0.18);
+  border-radius:18px;
+}
+
+.ctv-library-close {
+  color:rgba(249,252,255,1);
+  background-color:rgba(207,239,255,0.06);
+  border-color:rgba(160,223,255,0.18);
+  border-radius:18px;
+}
+
+.ctv-library {
+  background-color:rgba(1,14,27,0.72);
+  background-image:linear-gradient(180deg,rgba(0,11,23,0.1) 0%,rgba(4,21,38,0.61) 100%);
+  color:rgba(249,252,255,1);
+}
+
+.ctv-input-row.is-focused {
+  color:rgba(6,25,42,1);
+  background-color:rgba(255,213,155,1);
+  border-color:rgba(255,213,155,1);
+  box-shadow:0px 3px 12px 0px rgba(2,16,27,0.23);
+}
+
+.ctv-library-row.is-focused {
+  color:rgba(6,25,42,1);
+  background-color:rgba(255,213,155,1);
+  border-color:rgba(255,213,155,1);
+  box-shadow:0px 3px 12px 0px rgba(2,16,27,0.23);
+}
+
+.ctv-library-close.is-focused {
+  color:rgba(6,25,42,1);
+  background-color:rgba(255,213,155,1);
+  border-color:rgba(255,213,155,1);
+  box-shadow:0px 3px 12px 0px rgba(2,16,27,0.23);
+}
+
+.ctv-library-row.is-focused .ctv-label {
+  color:rgba(6,25,42,1);
+  text-shadow:0px 0px 0px rgba(0,0,0,0);
+}
+
+.ctv-library-close.is-focused .ctv-label {
+  color:rgba(6,25,42,1);
+  text-shadow:0px 0px 0px rgba(0,0,0,0);
+}
+
+.ctv-input-row.is-focused .ctv-label {
+  color:rgba(6,25,42,1);
+  text-shadow:0px 0px 0px rgba(0,0,0,0);
+}
+
+.ctv-weather {
+  color:rgba(249,252,255,1);
+  text-shadow:0px 3px 14px rgba(0,14,32,0.62);
+  font-weight:400;
+}
+
+.ctv-weather-temp {
+  color:rgba(249,252,255,1);
+  font-weight:500;
+}
+
+.ctv-weather-icon {
+  color:rgba(255,213,155,1);
+}
+
+.ctv-weather-secondary {
+  color:rgba(220,239,252,1);
+}
